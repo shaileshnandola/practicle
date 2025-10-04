@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+    color: black;
+}
+h2{
+    text-align: center;
+    background-color: gray;
+}
+td{
+    background-color: rgba(128, 128, 128, 0.397);
+    padding: 5px;
+    font-weight: 500;
+   
+}
+tr{
+    font-size: 20px;
+}
+input{
+    font-size:15px;
+}
+button{
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+    
+}
